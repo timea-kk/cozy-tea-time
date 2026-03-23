@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+    background-color: #000000;
+    font-family: Helvetica, sans-serif;
+    color: seashell;
+    text-align: center;
+
+}
+
+header {
+    height: 70px;
+    padding: 10px;
+    border-bottom: 1px solid seashell;
+    position: fixed;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    top: 0;
+    z-index: 10;
+}
+
+body {
+    margin-top: 70px;
+}
+
+#logo {
+    height: 50px;
+}
+
+#mission {
+    margin: 0px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    scroll-margin-top: 70px;
+}
+
+#navigation {
+    display: inline-flex;
+    gap: 20px;
+    font-size: 22px;
+}
+
+#img-mission {
+    height: 700px;
+} 
+
+#mission-description {
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   width: 1200px;
+}
+
+#featured-tea {
+    width: 1000px;
+    margin: 50px auto 0;
+}
+
+#featured-tea-description {
+    text-align: center;
+    margin: 0 auto;
+}
+
+#image-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.image-item {
+    text-align: center;
+}
+
+.image-item img {
+    width: 300px;
+    height: 200px;
+    display: block;
+}
+
+.image-item h4 {
+    margin: 10px 0 0 0;
+}
+
+#img-locations {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+} 
+
+#locations {
+    margin: 100px auto 0;
+    position: relative;
+    width: 1200px;
+    height: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    align-content: center;
+    box-sizing: border-box;
+}
+
+#locations h2 {
+    width: 100%;
+    z-index: 1;
+    margin: 0;
+    background-color: transparent;
+}
+
+.location-card {
+    position: relative;
+    z-index: 1;
+    width: 300px;
+    background-color: rgba(0, 0, 0, 1);
+    padding: 20px;
+}
+
+
+#footer {
+    height: 200px;
+    margin-top: 20px;
+}
+
+#copyright {
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+#copyright h5 {
+   text-align: left !important;
+
+}
